@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIGHT THE TOY SHOP — spot the difference</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #fff6e5; }
+  body { display: grid; place-items: center; }
+  canvas {
+    width: min(100vw, 177.78vh); height: auto; display: block;
+    touch-action: manipulation; cursor: pointer; user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
